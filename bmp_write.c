@@ -5,6 +5,7 @@
  * terms of the MIT license. See LICENSE for details.
  */
 
+#include <assert.h>
 #include <stdio.h>
 #include <string.h>
 #include "bmp_write.h"
@@ -44,6 +45,9 @@ bmp_write(
     const uint8_t* data,
     bmp_write_ImageFormat image_format
 ) {
+    assert(path);
+    assert(data);
+
     int ret = bmp_write_SUCCESS;
 
     // Compute bytes per pixels
