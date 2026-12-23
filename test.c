@@ -97,7 +97,7 @@ dimension_list[] = {
 };
 
 int
-main(int argc, char* argv[]) {
+main(void) {
     char path[1024];
 
     for(const Test* test = test_list; test->draw_func; ++test) {
