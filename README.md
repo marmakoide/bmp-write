@@ -9,6 +9,7 @@ This project is licensed under the MIT License.
 ## Requirements
 
 * A C99 compiler (uses `<stdint.h>`)
+* An implementation of the C standard library
 
 ## Installation
 
