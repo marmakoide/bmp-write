@@ -5,8 +5,8 @@
  * terms of the MIT license. See LICENSE for details.
  */
 
-#ifndef BMP_WRITE_H
-#define BMP_WRITE_H
+#ifndef ALGOKHOD_BMP_WRITE_H
+#define ALGOKHOD_BMP_WRITE_H
 
 
 #ifdef __cplusplus
@@ -63,4 +63,4 @@ bmp_write(
 #endif
 
 
-#endif /* BMP_WRITE_H */
+#endif /* ALGOKHOD_BMP_WRITE_H */
